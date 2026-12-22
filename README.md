@@ -1,6 +1,6 @@
 # DSA Prep
 
-A computer science textbook with practice built in, for your own computer: 22 chapters, 168 coding drills in Python
+A computer science textbook with practice built in, for your own computer: 23 chapters, 179 coding drills in Python
 and C++, and flashcards that come back on a schedule so you remember them. Everything runs locally and nothing is sent
 anywhere. There is nothing else to install.
 
